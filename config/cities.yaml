@@ -1,0 +1,112 @@
+cities:
+  - name: Tbilisi
+    country: Georgia
+    coordinates:
+      lat: 41.7151
+      lon: 44.8271
+    search_terms:
+      en: ["Tbilisi", "Tiflis"]
+      local: ["თბილისი"]
+    bounding_box:
+      min_lat: 41.6
+      max_lat: 41.8
+      min_lon: 44.7
+      max_lon: 44.9
+
+  - name: Baku
+    country: Azerbaijan
+    coordinates:
+      lat: 40.4093
+      lon: 49.8671
+    search_terms:
+      en: ["Baku"]
+      local: ["Bakı"]
+    bounding_box:
+      min_lat: 40.3
+      max_lat: 40.5
+      min_lon: 49.7
+      max_lon: 50.0
+
+  - name: Tashkent
+    country: Uzbekistan
+    coordinates:
+      lat: 41.2995
+      lon: 69.2401
+    search_terms:
+      en: ["Tashkent"]
+      local: ["Тошкент", "Toshkent"]
+    bounding_box:
+      min_lat: 41.2
+      max_lat: 41.4
+      min_lon: 69.1
+      max_lon: 69.4
+
+  - name: Almaty
+    country: Kazakhstan
+    coordinates:
+      lat: 43.2220
+      lon: 76.8512
+    search_terms:
+      en: ["Almaty", "Alma-Ata"]
+      local: ["Алматы"]
+    bounding_box:
+      min_lat: 43.1
+      max_lat: 43.3
+      min_lon: 76.7
+      max_lon: 77.0
+
+  - name: Yerevan
+    country: Armenia
+    coordinates:
+      lat: 40.1792
+      lon: 44.4991
+    search_terms:
+      en: ["Yerevan", "Erevan"]
+      local: ["Երևան"]
+    bounding_box:
+      min_lat: 40.1
+      max_lat: 40.3
+      min_lon: 44.4
+      max_lon: 44.6
+
+  - name: Salalah
+    country: Oman
+    coordinates:
+      lat: 17.0151
+      lon: 54.0924
+    search_terms:
+      en: ["Salalah", "Salala"]
+      local: ["صلالة"]
+    bounding_box:
+      min_lat: 16.9
+      max_lat: 17.1
+      min_lon: 54.0
+      max_lon: 54.2
+
+  - name: Kabul
+    country: Afghanistan
+    coordinates:
+      lat: 34.5553
+      lon: 69.2075
+    search_terms:
+      en: ["Kabul"]
+      local: ["کابل"]
+    bounding_box:
+      min_lat: 34.4
+      max_lat: 34.7
+      min_lon: 69.1
+      max_lon: 69.3
+
+  - name: Damascus
+    country: Syria
+    coordinates:
+      lat: 33.5138
+      lon: 36.2765
+    search_terms:
+      en: ["Damascus"]
+      local: ["دمشق", "Dimashq"]
+    bounding_box:
+      min_lat: 33.4
+      max_lat: 33.6
+      min_lon: 36.2
+      max_lon: 36.4

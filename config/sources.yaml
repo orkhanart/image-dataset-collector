@@ -1,0 +1,46 @@
+sources:
+  flickr:
+    enabled: true
+    api_key_env: FLICKR_API_KEY
+    api_secret_env: FLICKR_API_SECRET
+    rate_limit: 3600  # requests per hour
+    batch_size: 100
+    min_width: 1920
+    min_height: 1080
+    min_either_dimension: 1000
+    preferred_sizes:
+      - "Original"      # url_o
+      - "Large 2048"    # url_k
+      - "Large 1600"    # url_h
+      - "Large"         # url_l
+    licenses:  # Only CC and public domain
+      - "4"   # CC Attribution
+      - "5"   # CC Attribution-ShareAlike
+      - "7"   # No known copyright restrictions
+      - "9"   # CC0 (Public Domain)
+      - "10"  # Public Domain Mark
+
+  bing:
+    enabled: true
+    api_key_env: BING_API_KEY
+    use_searchapi: true   # true = SearchAPI.io, false = Microsoft Bing API
+    rate_limit: 1000  # requests per month (SearchAPI.io free tier)
+    batch_size: 50
+    min_width: 1920
+    min_height: 1080
+    min_either_dimension: 1000
+    size_filter: "large"  # SearchAPI: small, medium, large, extra_large
+    image_type: "Photo"   # Photo, Clipart, Line, etc.
+
+  # unsplash:
+  #   enabled: false  # Disabled: Requires manual approval (5-10 business days)
+  #   api_key_env: UNSPLASH_ACCESS_KEY
+  #   rate_limit: 50
+  #   batch_size: 30
+  #   min_width: 1920
+  #   min_height: 1080
+
+  # satellite:
+  #   enabled: false  # Disabled: Not using satellite imagery for this project
+  #   provider: "sentinel"
+  #   api_key_env: SENTINEL_API_KEY
